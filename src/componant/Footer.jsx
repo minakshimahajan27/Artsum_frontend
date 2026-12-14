@@ -188,8 +188,7 @@ export default function Footer() {
                 fontSize: '14px',
                 lineHeight: '1.8'
               }}>
-                Plot No. A 26/1, NICE Area, MIDC Satpur,
-                Nashik, Maharashtra - 422007
+               Plot No. A 26/1, Nice Area, MIDC Satpur, Nashik – 422007.
               </span>
             </div>
 
@@ -207,7 +206,7 @@ export default function Footer() {
                 style={{ color: '#b8ed35', marginTop: '5px' }} />
               <a href="mailto:artsuminfra@gmail.com"
                 style={linkStyle}>
-                artsuminfra@gmail.com
+               artsuminfra@gmail.com
               </a>
             </div>
 

@@ -230,7 +230,7 @@ export default function Navbar() {
                   <li>
                     <a
                       className="dropdown-item py-2"
-                      href="/products"
+                      href="/products/all-product"
                     >
                       All Products
                     </a>
