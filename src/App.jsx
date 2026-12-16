@@ -8,7 +8,7 @@ import GoogleTranslate from "../src/pages/GoogleTranslate";
 export default function App() {
   return (
     <div>
-       <GoogleTranslate />
+       <GoogleTranslate/>
       <AppRoutes />
      
     </div>
