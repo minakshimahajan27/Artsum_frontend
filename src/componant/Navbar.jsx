@@ -2481,7 +2481,7 @@ export default function Navbar() {
             {/* SOCIAL ICONS */}
 
             <div className="col-lg-3 d-none d-lg-flex justify-content-end">
-              <div className="d-flex align-items-center gap-4">
+              {/* <div className="d-flex align-items-center gap-4">
 
                 <a href="#" className="text-white">
                   <FaLinkedinIn />
@@ -2499,7 +2499,56 @@ export default function Navbar() {
                   <FaYoutube />
                 </a>
 
-              </div>
+              </div> */}
+
+
+<div className="d-flex align-items-center gap-4">
+
+  {/* LinkedIn */}
+  <a
+    href="YOUR_LINKEDIN_PAGE_URL"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-white"
+  >
+    <FaLinkedinIn />
+  </a>
+
+  {/* Facebook */}
+  
+<a
+  href="https://www.facebook.com/profile.php?id=61578202796716"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-white"
+  aria-label="Facebook"
+>
+  <FaFacebookF />
+</a>
+
+
+  {/* Instagram */}
+  <a
+    href="https://www.instagram.com/artsum_infratech_pvt_ltd/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-white"
+  >
+    <FaInstagram />
+  </a>
+
+  {/* YouTube */}
+  <a
+    href="https://www.youtube.com/@ArtsumInfratech"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-white"
+  >
+    <FaYoutube />
+  </a>
+
+</div>
+
             </div>
 
           </div>

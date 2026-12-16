@@ -349,12 +349,30 @@ export default function Footer() {
     }
   ]
 
-  const socialLinks = [
-    { icon: <FaFacebookF />, link: '#', label: 'Facebook' },
-    { icon: <FaInstagram />, link: '#', label: 'Instagram' },
-    { icon: <FaLinkedinIn />, link: '#', label: 'LinkedIn' },
-    { icon: <FaYoutube />, link: '#', label: 'YouTube' }
-  ]
+  
+const socialLinks = [
+  {
+    icon: <FaFacebookF />,
+    link: 'https://www.facebook.com/profile.php?id=61578202796716',
+    label: 'Facebook'
+  },
+  {
+    icon: <FaInstagram />,
+    link: 'https://www.instagram.com/artsum_infratech_pvt_ltd/',
+    label: 'Instagram'
+  },
+  {
+    icon: <FaLinkedinIn />,
+    link: '#', // Add LinkedIn page URL
+    label: 'LinkedIn'
+  },
+  {
+    icon: <FaYoutube />,
+    link: 'https://www.youtube.com/@ArtsumInfratech',
+    label: 'YouTube'
+  }
+];
+
 
   const linkStyle = {
     color: '#c3d8ce',

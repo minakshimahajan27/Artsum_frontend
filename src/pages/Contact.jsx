@@ -117,7 +117,7 @@ ${formData.message}`
                 </p>
 
                 <span className="contact-detail-placeholder">
-                  Add Your Contact Number
+                  +91 XXXXX XXXXX
                 </span>
               </div>
             </div>
@@ -137,7 +137,7 @@ ${formData.message}`
                 </p>
 
                 <span className="contact-detail-placeholder">
-                  Add Your Official Email
+                  artsuminfra@gmail.com
                 </span>
               </div>
             </div>
@@ -157,7 +157,7 @@ ${formData.message}`
                 </p>
 
                 <span className="contact-detail-placeholder">
-                  Nashik, Maharashtra, India
+                 Plot No. A 26/1, NICE Area, MIDC Satpur, Nashik – 422007.
                 </span>
               </div>
             </div>
